@@ -1,4 +1,4 @@
-FROM amazon/aws-cli:2.39.1
+FROM amazon/aws-cli:2.44.9
 
 COPY delete.sh /delete.sh
 
